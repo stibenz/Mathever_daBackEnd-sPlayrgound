@@ -1375,7 +1375,15 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_cbmis")
 }],
+<<<<<<< HEAD
 "loop": false,
+=======
+<<<<<<< HEAD
+"loop": false,
+=======
+"loop": true,
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 "name": &"attack",
 "speed": 12.0
 }, {
@@ -1494,7 +1502,14 @@ position = Vector2(0, 3)
 scale = Vector2(1.5, 1.5)
 
 [node name="Frosty" type="AnimatedSprite2D" parent="." unique_id=540746188]
+<<<<<<< HEAD
 visible = false
+=======
+<<<<<<< HEAD
+=======
+visible = false
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 position = Vector2(-0.9999962, 2.9999847)
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_ueo3c")
@@ -1522,6 +1537,17 @@ offset = Vector2(0, 20)
 [node name="Sparky" type="AnimatedSprite2D" parent="." unique_id=216383517]
 visible = false
 sprite_frames = SubResource("SpriteFrames_8nmj7")
+<<<<<<< HEAD
 animation = &"idle"
 autoplay = "idle"
+=======
+<<<<<<< HEAD
+animation = &"idle"
+autoplay = "idle"
+=======
+animation = &"attack"
+autoplay = "idle"
+frame_progress = 0.022187548
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 offset = Vector2(0, 60)

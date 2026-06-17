@@ -10,8 +10,18 @@ config_version=5
 
 [application]
 
+<<<<<<< HEAD
 config/name="MATH-ever It Takes Full Game"
 run/main_scene="uid://beoqiy8ns6mqe"
+=======
+<<<<<<< HEAD
+config/name="MATH-ever It Takes Full Game Iteration #1"
+run/main_scene="uid://beoqiy8ns6mqe"
+=======
+config/name="MATH-ever It Takes Full Game"
+run/main_scene="uid://dqm2e6hyf558t"
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -19,11 +29,20 @@ config/icon="res://icon.svg"
 
 SoundManager="*res://scripts/sound_manager.gd"
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 [display]
 
 window/size/mode=4
 window/stretch/mode="canvas_items"
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 [input]
 
 ui_accept={

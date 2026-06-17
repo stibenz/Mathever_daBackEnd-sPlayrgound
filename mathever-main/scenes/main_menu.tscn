@@ -12,10 +12,19 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bqqt6"]
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 [sub_resource type="LabelSettings" id="LabelSettings_bqqt6"]
 font = ExtResource("2_ekxnf")
 font_size = 15
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 [node name="MainMenu" type="Control" unique_id=313162950]
 layout_mode = 3
 anchors_preset = 15
@@ -109,6 +118,27 @@ text = "EXIT"
 
 [node name="OptionsPanel" type="ColorRect" parent="." unique_id=1779061520]
 visible = false
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+custom_minimum_size = Vector2(450, 200)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.3046875
+anchor_top = 0.22993827
+anchor_right = 0.6953125
+anchor_bottom = 0.68364197
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.21230483, 0.21230483, 0.21230483, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OptionsPanel" unique_id=2079851126]
+layout_mode = 0
+offset_right = 449.0
+offset_bottom = 237.0
+=======
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 custom_minimum_size = Vector2(450, 350)
 layout_mode = 1
 anchors_preset = 8
@@ -126,18 +156,32 @@ color = Color(0.21230483, 0.21230483, 0.21230483, 1)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="OptionsPanel" unique_id=2079851126]
 layout_mode = 0
+<<<<<<< HEAD
 offset_right = 449.0
 offset_bottom = 237.0
+=======
+offset_right = 40.0
+offset_bottom = 40.0
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 
 [node name="OptionsTitle" type="Label" parent="OptionsPanel/VBoxContainer" unique_id=1094148331]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_ekxnf")
 theme_override_font_sizes/font_size = 64
 text = "Credits"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 horizontal_alignment = 1
 
 [node name="Credits" type="Label" parent="OptionsPanel/VBoxContainer" unique_id=339827911]
 layout_mode = 2
+<<<<<<< HEAD
+=======
+theme_override_font_sizes/font_size = 20
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 text = "Back-End Developer - Gerald Steven A. Joven
 Front-End Developer - Jairus Crimson M. Ogalesco
 UI/UX Designer - Simone Rafael G. Franco
@@ -151,6 +195,14 @@ You
 "
 label_settings = SubResource("LabelSettings_bqqt6")
 horizontal_alignment = 1
+<<<<<<< HEAD
+=======
+=======
+
+[node name="Credits" type="Label" parent="OptionsPanel/VBoxContainer" unique_id=339827911]
+layout_mode = 2
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 
 [node name="OptionsSpacer" type="Control" parent="OptionsPanel/VBoxContainer" unique_id=1239907166]
 layout_mode = 2
@@ -165,6 +217,10 @@ theme_override_styles/pressed = SubResource("StyleBoxEmpty_ekxnf")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_wu84c")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
 text = "BACK"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
 
 [node name="FadeOverlay" type="CanvasLayer" parent="." unique_id=1520384209]
 
@@ -176,3 +232,8 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
+>>>>>>> 78df9c48ea4c9458079397bccf57e4c6acd1370d
