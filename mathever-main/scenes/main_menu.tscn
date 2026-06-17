@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://beoqiy8ns6mqe"]
+
+[ext_resource type="Script" uid="uid://bfjcmqb1mehdt" path="res://scenes/main_menu.gd" id="1_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://h3mohw1ejy8c" path="res://Main Menu/bgmainmenureal.png" id="1_ekxnf"]
+[ext_resource type="FontFile" uid="uid://cjd1l3cnh4d7r" path="res://font/VCR_OSD_MONO_1.001.ttf" id="2_ekxnf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l6cm7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ekxnf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wu84c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bqqt6"]
+
+[node name="MainMenu" type="Control" unique_id=313162950]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bqqt6")
+
+[node name="Background" type="TextureRect" parent="." unique_id=899095970]
+modulate = Color(0.6847319, 0.68473196, 0.6847318, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ekxnf")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=853456218]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -11.0
+offset_top = -14.0
+offset_right = -11.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1026405759]
+layout_mode = 2
+
+[node name="LeftColumn" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1671555319]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/HBoxContainer/LeftColumn" unique_id=1419054823]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8983909, 0.898391, 0.8983909, 1)
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 75
+text = "MATH-EVER 
+   IT TAKES"
+
+[node name="Spacer" type="Control" parent="MarginContainer/HBoxContainer/LeftColumn" unique_id=1175033336]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MenuButtons" type="VBoxContainer" parent="MarginContainer/HBoxContainer/LeftColumn" unique_id=2029466784]
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="MarginContainer/HBoxContainer/LeftColumn/MenuButtons" unique_id=431123764]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.17799836, 0.17001176, 0.17038521, 1)
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_l6cm7")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_wu84c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "START"
+
+[node name="CreditsButton" type="Button" parent="MarginContainer/HBoxContainer/LeftColumn/MenuButtons" unique_id=1497650220]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.17799836, 0.17001176, 0.17038521, 1)
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_l6cm7")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_wu84c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "CREDITS"
+
+[node name="ExitButton" type="Button" parent="MarginContainer/HBoxContainer/LeftColumn/MenuButtons" unique_id=1533687013]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.17799836, 0.17001176, 0.17038521, 1)
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_l6cm7")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_wu84c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "EXIT"
+
+[node name="OptionsPanel" type="ColorRect" parent="." unique_id=1779061520]
+visible = false
+custom_minimum_size = Vector2(450, 350)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.21230483, 0.21230483, 0.21230483, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OptionsPanel" unique_id=2079851126]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="OptionsTitle" type="Label" parent="OptionsPanel/VBoxContainer" unique_id=1094148331]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 64
+text = "Credits"
+
+[node name="Credits" type="Label" parent="OptionsPanel/VBoxContainer" unique_id=339827911]
+layout_mode = 2
+
+[node name="OptionsSpacer" type="Control" parent="OptionsPanel/VBoxContainer" unique_id=1239907166]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="OptionsPanel/VBoxContainer" unique_id=1591849186]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.17799836, 0.17001176, 0.17038521, 1)
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_l6cm7")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_wu84c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqqt6")
+text = "BACK"
