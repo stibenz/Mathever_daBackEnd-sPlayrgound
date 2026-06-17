@@ -332,7 +332,13 @@ func restore_ui_visibility() -> void:
 
 func _on_retry_pressed() -> void:
 	clear_input()
+<<<<<<< HEAD
 	get_tree().reload_current_scene() # <-- Clears memory and restarts the fight clean!
+=======
+	retry_button.hide()
+	restore_ui_visibility()
+	retry_requested.emit()
+>>>>>>> cb7a67e7b6df28b3a197cb6d9f9eddfc154c69e7
 
 func _on_quit_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
